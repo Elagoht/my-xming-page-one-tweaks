@@ -1,0 +1,11 @@
+# Never share the signing key or its password
+signing/
+*.jks
+*.keystore
+build/
+*.apk
+# Device backups and logs contain personal data
+backup/
+audit/
+.DS_Store
+__pycache__/

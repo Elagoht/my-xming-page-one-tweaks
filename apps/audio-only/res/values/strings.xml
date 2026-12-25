@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Audio Only</string>
+    <string name="service_name">Audio Only: remote buttons</string>
+    <string name="service_desc">The Netflix button turns the projector light off and on by selecting "Picture off" in Settings. The YouTube button opens YouTube, or Spotify when held. Other buttons are neither changed nor recorded.</string>
+    <string name="dream_name">Sand and clock</string>
+</resources>
