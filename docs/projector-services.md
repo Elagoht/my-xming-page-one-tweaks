@@ -12,6 +12,7 @@ Needs `fengmi.permission.MANAGE_PROJECTOR`, which any app can request.
 - **Reads and writes use different coordinates.** Reading returns each corner's inward distance from its own screen corner. Writing expects absolute positions on a 1920 × 1080 screen. A top right corner that reads as `(2, 1)` must be written as `(1918, 1)`.
 - Writing reports success even when the driver refuses the shape, so read the value back.
 - A failed read returns zeros. Zeros are only real when `isKeystoneReset` is true.
+- The driver stores accepted corners itself; they were still in place after a restart.
 - The driver refuses extreme shapes, for example corner angles outside 45-135°.
 
 ## MotorService
